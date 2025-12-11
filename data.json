@@ -175,6 +175,22 @@
                     "date modified": "2025-12-10 04:41:40"
                 }
             ]
+        },
+        "arnold": {
+            "profpic": "",
+            "email": "arnold@gmail.com",
+            "password": "$2y$10$gl3foiAnZhmv\/JHpgj8MjOBzg\/FAfBmwzMwW3D04LO2zQGK3oourW",
+            "security_questions": [],
+            "posts": [
+                {
+                    "id": "69396209a1e93",
+                    "title": "Panot ako",
+                    "content": "totoo yan",
+                    "image": null,
+                    "date created": "2025-12-10 13:05:29",
+                    "date modified": "2025-12-10 13:05:29"
+                }
+            ]
         }
     }
 }
